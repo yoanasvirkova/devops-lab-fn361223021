@@ -24,3 +24,9 @@ venv/
 
 # MkDocs build output
 site/
+# Terraform
+.terraform/
+*.tfstate*
+hi.txt
+out.json
+cloud/lambda/fn.zip
